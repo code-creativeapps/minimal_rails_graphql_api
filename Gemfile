@@ -11,5 +11,5 @@ group :development, :test do
   gem "brakeman", require: false
   gem "rubocop-rails-omakase", require: false
 end
-gem "graphql", "~> 2.5"
+gem "graphql", "~> 2.6"
 gem "graphiql-rails", "~> 1.10"

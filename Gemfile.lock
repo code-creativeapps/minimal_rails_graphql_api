@@ -99,7 +99,7 @@ GEM
       activesupport (>= 6.1)
     graphiql-rails (1.10.5)
       railties
-    graphql (2.5.18)
+    graphql (2.6.1)
       base64
       fiber-storage
       logger
@@ -287,7 +287,7 @@ DEPENDENCIES
   brakeman
   debug
   graphiql-rails (~> 1.10)
-  graphql (~> 2.5)
+  graphql (~> 2.6)
   puma (>= 5.0)
   rails (~> 7.2.3)
   rubocop-rails-omakase
